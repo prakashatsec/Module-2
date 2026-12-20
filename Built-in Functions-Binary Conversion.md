@@ -10,7 +10,8 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-Add Code Here
+<img width="820" height="500" alt="ChatGPT Image Dec 20, 2026, 02_41_18 PM" src="https://github.com/user-attachments/assets/1c94304a-1d26-4964-b31f-4a470abb2747" />
+
 
 ## Output
 
